@@ -14436,11 +14436,11 @@
                 "vnString": "2/2"
               },
               {
-                "arString": "3/6",
-                "enString": "3/6",
-                "frenchString": "3/6",
-                "idString": "3/6",
-                "vnString": "3/6"
+                "arString": "3/5",
+                "enString": "3/5",
+                "frenchString": "3/5",
+                "idString": "3/5",
+                "vnString": "3/5"
               },
               {
                 "arString": "2/4",
@@ -18132,11 +18132,11 @@
                 "vnString": "Water"
               },
               {
-                "arString": "Ice",
-                "enString": "Ice",
-                "frenchString": "Ice",
-                "idString": "Ice",
-                "vnString": "Ice"
+                "arString": "Wood",
+                "enString": "Wood",
+                "frenchString": "Wood",
+                "idString": "Wood",
+                "vnString": "Wood"
               },
               {
                 "arString": "Air",
@@ -18154,18 +18154,18 @@
               }
             ],
             "correctAnswer": {
-              "arString": "Ice",
-              "enString": "Ice",
-              "frenchString": "Ice",
-              "idString": "Ice",
-              "vnString": "Ice"
+              "arString": "Wood",
+              "enString": "Wood",
+              "frenchString": "Wood",
+              "idString": "Wood",
+              "vnString": "Wood"
             },
             "hint": {
-              "arString": "Ice",
-              "enString": "Ice",
-              "frenchString": "Ice",
-              "idString": "Ice",
-              "vnString": "Ice"
+              "arString": "Wood",
+              "enString": "Wood",
+              "frenchString": "Wood",
+              "idString": "Wood",
+              "vnString": "Wood"
             },
             "id": 79,
             "question": {
@@ -18889,11 +18889,11 @@
             },
             "id": 92,
             "question": {
-              "arString": "Which continent is known as the 'Dark Continent'?",
-              "enString": "Which continent is known as the 'Dark Continent'?",
-              "frenchString": "Which continent is known as the 'Dark Continent'?",
-              "idString": "Which continent is known as the 'Dark Continent'?",
-              "vnString": "Which continent is known as the 'Dark Continent'?"
+              "arString": "Which continent has the Sahara Desert and the Nile River?",
+              "enString": "Which continent has the Sahara Desert and the Nile River?",
+              "frenchString": "Which continent has the Sahara Desert and the Nile River?",
+              "idString": "Which continent has the Sahara Desert and the Nile River?",
+              "vnString": "Which continent has the Sahara Desert and the Nile River?"
             }
           },
           {
@@ -20178,11 +20178,11 @@
           {
             "answers": [
               {
-                "arString": "Ice",
-                "enString": "Ice",
-                "frenchString": "Ice",
-                "idString": "Ice",
-                "vnString": "Ice"
+                "arString": "Wood",
+                "enString": "Wood",
+                "frenchString": "Wood",
+                "idString": "Wood",
+                "vnString": "Wood"
               },
               {
                 "arString": "Water",
@@ -20207,18 +20207,18 @@
               }
             ],
             "correctAnswer": {
-              "arString": "Ice",
-              "enString": "Ice",
-              "frenchString": "Ice",
-              "idString": "Ice",
-              "vnString": "Ice"
+              "arString": "Wood",
+              "enString": "Wood",
+              "frenchString": "Wood",
+              "idString": "Wood",
+              "vnString": "Wood"
             },
             "hint": {
-              "arString": "Ice",
-              "enString": "Ice",
-              "frenchString": "Ice",
-              "idString": "Ice",
-              "vnString": "Ice"
+              "arString": "Wood",
+              "enString": "Wood",
+              "frenchString": "Wood",
+              "idString": "Wood",
+              "vnString": "Wood"
             },
             "id": 16,
             "question": {
@@ -22562,11 +22562,11 @@
                 "vnString": "does"
               },
               {
-                "arString": "did",
-                "enString": "did",
-                "frenchString": "did",
-                "idString": "did",
-                "vnString": "did"
+                "arString": "done",
+                "enString": "done",
+                "frenchString": "done",
+                "idString": "done",
+                "vnString": "done"
               },
               {
                 "arString": "doing",
@@ -23666,11 +23666,11 @@
                 "vnString": "has"
               },
               {
-                "arString": "had",
-                "enString": "had",
-                "frenchString": "had",
-                "idString": "had",
-                "vnString": "had"
+                "arString": "is",
+                "enString": "is",
+                "frenchString": "is",
+                "idString": "is",
+                "vnString": "is"
               },
               {
                 "arString": "having",
@@ -24218,11 +24218,11 @@
                 "vnString": "does"
               },
               {
-                "arString": "did",
-                "enString": "did",
-                "frenchString": "did",
-                "idString": "did",
-                "vnString": "did"
+                "arString": "done",
+                "enString": "done",
+                "frenchString": "done",
+                "idString": "done",
+                "vnString": "done"
               },
               {
                 "arString": "doing",
@@ -24770,11 +24770,11 @@
                 "vnString": "having"
               },
               {
-                "arString": "had",
-                "enString": "had",
-                "frenchString": "had",
-                "idString": "had",
-                "vnString": "had"
+                "arString": "are",
+                "enString": "are",
+                "frenchString": "are",
+                "idString": "are",
+                "vnString": "are"
               },
               {
                 "arString": "has",
@@ -28143,11 +28143,11 @@
                 "vnString": "has"
               },
               {
-                "arString": "had",
-                "enString": "had",
-                "frenchString": "had",
-                "idString": "had",
-                "vnString": "had"
+                "arString": "is",
+                "enString": "is",
+                "frenchString": "is",
+                "idString": "is",
+                "vnString": "is"
               },
               {
                 "arString": "have",
@@ -29193,11 +29193,11 @@
                 "vnString": "have"
               },
               {
-                "arString": "had",
-                "enString": "had",
-                "frenchString": "had",
-                "idString": "had",
-                "vnString": "had"
+                "arString": "is",
+                "enString": "is",
+                "frenchString": "is",
+                "idString": "is",
+                "vnString": "is"
               },
               {
                 "arString": "having",
@@ -30366,18 +30366,18 @@
               }
             ],
             "correctAnswer": {
-              "arString": "Kangaroo",
-              "enString": "Kangaroo",
-              "frenchString": "Kangaroo",
-              "idString": "Kangaroo",
-              "vnString": "Kangaroo"
+              "arString": "Platypus",
+              "enString": "Platypus",
+              "frenchString": "Platypus",
+              "idString": "Platypus",
+              "vnString": "Platypus"
             },
             "hint": {
-              "arString": "Kangaroo",
-              "enString": "Kangaroo",
-              "frenchString": "Kangaroo",
-              "idString": "Kangaroo",
-              "vnString": "Kangaroo"
+              "arString": "Platypus",
+              "enString": "Platypus",
+              "frenchString": "Platypus",
+              "idString": "Platypus",
+              "vnString": "Platypus"
             },
             "id": 50,
             "question": {
@@ -31401,11 +31401,11 @@
                 "vnString": "have"
               },
               {
-                "arString": "had",
-                "enString": "had",
-                "frenchString": "had",
-                "idString": "had",
-                "vnString": "had"
+                "arString": "is",
+                "enString": "is",
+                "frenchString": "is",
+                "idString": "is",
+                "vnString": "is"
               },
               {
                 "arString": "having",
@@ -33087,11 +33087,11 @@
             },
             "id": 99,
             "question": {
-              "arString": "Which word completes the sentence: 'He ____ played the piano before.'?",
-              "enString": "Which word completes the sentence: 'He ____ played the piano before.'?",
-              "frenchString": "Which word completes the sentence: 'He ____ played the piano before.'?",
-              "idString": "Which word completes the sentence: 'He ____ played the piano before.'?",
-              "vnString": "Which word completes the sentence: 'He ____ played the piano before.'?"
+              "arString": "Which word completes the sentence: 'He ____ played the piano before he learned the guitar.'?",
+              "enString": "Which word completes the sentence: 'He ____ played the piano before he learned the guitar.'?",
+              "frenchString": "Which word completes the sentence: 'He ____ played the piano before he learned the guitar.'?",
+              "idString": "Which word completes the sentence: 'He ____ played the piano before he learned the guitar.'?",
+              "vnString": "Which word completes the sentence: 'He ____ played the piano before he learned the guitar.'?"
             }
           },
           {
@@ -38759,11 +38759,11 @@
                 "vnString": "-3"
               },
               {
-                "arString": "0",
-                "enString": "0",
-                "frenchString": "0",
-                "idString": "0",
-                "vnString": "0"
+                "arString": "|-3|",
+                "enString": "|-3|",
+                "frenchString": "|-3|",
+                "idString": "|-3|",
+                "vnString": "|-3|"
               },
               {
                 "arString": "-(-3)",
@@ -49423,26 +49423,26 @@
                 "vnString": "Francium"
               },
               {
-                "arString": "Which",
-                "enString": "Which",
-                "frenchString": "Which",
-                "idString": "Which",
-                "vnString": "Which"
+                "arString": "Iron",
+                "enString": "Iron",
+                "frenchString": "Iron",
+                "idString": "Iron",
+                "vnString": "Iron"
               }
             ],
             "correctAnswer": {
-              "arString": "Which",
-              "enString": "Which",
-              "frenchString": "Which",
-              "idString": "Which",
-              "vnString": "Which"
+              "arString": "Iron",
+              "enString": "Iron",
+              "frenchString": "Iron",
+              "idString": "Iron",
+              "vnString": "Iron"
             },
             "hint": {
-              "arString": "Which",
-              "enString": "Which",
-              "frenchString": "Which",
-              "idString": "Which",
-              "vnString": "Which"
+              "arString": "Iron",
+              "enString": "Iron",
+              "frenchString": "Iron",
+              "idString": "Iron",
+              "vnString": "Iron"
             },
             "id": 95,
             "question": {
@@ -80996,11 +80996,11 @@
                 "vnString": "Speed"
               },
               {
-                "arString": "Fast",
-                "enString": "Fast",
-                "frenchString": "Fast",
-                "idString": "Fast",
-                "vnString": "Fast"
+                "arString": "Speedy",
+                "enString": "Speedy",
+                "frenchString": "Speedy",
+                "idString": "Speedy",
+                "vnString": "Speedy"
               }
             ],
             "correctAnswer": {
@@ -82255,11 +82255,11 @@
                 "vnString": "A fairy tale"
               },
               {
-                "arString": "la_3q39a3",
-                "enString": "la_3q39a3",
-                "frenchString": "la_3q39a3",
-                "idString": "la_3q39a3",
-                "vnString": "la_3q39a3"
+                "arString": "A story about a dragon",
+                "enString": "A story about a dragon",
+                "frenchString": "A story about a dragon",
+                "idString": "A story about a dragon",
+                "vnString": "A story about a dragon"
               },
               {
                 "arString": "A made-up adventure",
@@ -85466,11 +85466,11 @@
                 "vnString": "The girls book"
               },
               {
-                "arString": "The girls' book",
-                "enString": "The girls' book",
-                "frenchString": "The girls' book",
-                "idString": "The girls' book",
-                "vnString": "The girls' book"
+                "arString": "The girl book's",
+                "enString": "The girl book's",
+                "frenchString": "The girl book's",
+                "idString": "The girl book's",
+                "vnString": "The girl book's"
               },
               {
                 "arString": "The girl book",
@@ -90825,11 +90825,11 @@
                 "vnString": "The teachers desk"
               },
               {
-                "arString": "The teachers' desk",
-                "enString": "The teachers' desk",
-                "frenchString": "The teachers' desk",
-                "idString": "The teachers' desk",
-                "vnString": "The teachers' desk"
+                "arString": "The teacher desk's",
+                "enString": "The teacher desk's",
+                "frenchString": "The teacher desk's",
+                "idString": "The teacher desk's",
+                "vnString": "The teacher desk's"
               },
               {
                 "arString": "The teacher desk",
@@ -173332,11 +173332,11 @@
             },
             "id": 35,
             "question": {
-              "arString": "What is a.testable explanation for an observation called?",
-              "enString": "What is a.testable explanation for an observation called?",
-              "frenchString": "What is a.testable explanation for an observation called?",
-              "idString": "What is a.testable explanation for an observation called?",
-              "vnString": "What is a.testable explanation for an observation called?"
+              "arString": "What is a testable explanation for an observation called?",
+              "enString": "What is a testable explanation for an observation called?",
+              "frenchString": "What is a testable explanation for an observation called?",
+              "idString": "What is a testable explanation for an observation called?",
+              "vnString": "What is a testable explanation for an observation called?"
             }
           }
         ],
@@ -216570,11 +216570,11 @@
                 "vnString": "The Mayan Empire"
               },
               {
-                "arString": "The Inca Empire",
-                "enString": "The Inca Empire",
-                "frenchString": "The Inca Empire",
-                "idString": "The Inca Empire",
-                "vnString": "The Inca Empire"
+                "arString": "The Zulu Empire",
+                "enString": "The Zulu Empire",
+                "frenchString": "The Zulu Empire",
+                "idString": "The Zulu Empire",
+                "vnString": "The Zulu Empire"
               }
             ],
             "correctAnswer": {
