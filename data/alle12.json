@@ -3749,11 +3749,11 @@
             },
             "id": 68,
             "question": {
-              "arString": "Which animal can swim?",
-              "enString": "Which animal can swim?",
-              "frenchString": "Which animal can swim?",
-              "idString": "Which animal can swim?",
-              "vnString": "Which animal can swim?"
+              "arString": "Which animal is a pet that likes to play fetch?",
+              "enString": "Which animal is a pet that likes to play fetch?",
+              "frenchString": "Which animal is a pet that likes to play fetch?",
+              "idString": "Which animal is a pet that likes to play fetch?",
+              "vnString": "Which animal is a pet that likes to play fetch?"
             }
           },
           {
@@ -12849,18 +12849,18 @@
               }
             ],
             "correctAnswer": {
-              "arString": "76",
-              "enString": "76",
-              "frenchString": "76",
-              "idString": "76",
-              "vnString": "76"
+              "arString": "75",
+              "enString": "75",
+              "frenchString": "75",
+              "idString": "75",
+              "vnString": "75"
             },
             "hint": {
-              "arString": "76",
-              "enString": "76",
-              "frenchString": "76",
-              "idString": "76",
-              "vnString": "76"
+              "arString": "75",
+              "enString": "75",
+              "frenchString": "75",
+              "idString": "75",
+              "vnString": "75"
             },
             "id": 83,
             "question": {
@@ -76037,11 +76037,11 @@
             },
             "id": 51,
             "question": {
-              "arString": "Who is a character in a story?",
-              "enString": "Who is a character in a story?",
-              "frenchString": "Who is a character in a story?",
-              "idString": "Who is a character in a story?",
-              "vnString": "Who is a character in a story?"
+              "arString": "What do we call a person or animal in a story?",
+              "enString": "What do we call a person or animal in a story?",
+              "frenchString": "What do we call a person or animal in a story?",
+              "idString": "What do we call a person or animal in a story?",
+              "vnString": "What do we call a person or animal in a story?"
             }
           },
           {
